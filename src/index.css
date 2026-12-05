@@ -179,7 +179,7 @@ body {
 .hero-earth-map {
   z-index: 0;
   border-radius: inherit;
-  background-image: url("https://threejs.org/examples/textures/planets/earth_atmos_2048.jpg");
+  background-image: url("/earth_atmos_2048.jpg");
   background-repeat: repeat-x;
   background-position: 0 0;
   background-size: 200% 100%;
